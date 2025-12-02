@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GET FIT</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>GET FIT</h1>
+  </header>
+
+  <nav>
+    <button id="btn-exercises">EXERCISES</button>
+    <button id="btn-programs">PROGRAMS</button>
+    <button id="btn-macros">MACROS CALCULATOR</button>
+    <select id="muscle-filter" onchange="filterExercises()"> 
+      <option value="">All Muscles</option>
+      <option value="Chest">Chest</option>
+      <option value="Back">Back</option>
+      <option value="Legs">Legs</option>
+      <option value="Shoulders">Shoulders</option>
+      <option value="Biceps">Biceps</option>
+      <option value="Triceps">Triceps</option>
+      <option value="Core">Core</option>
+    </select>
+  </nav>
+
+  <section class="search-section">
+    <input type="text" id="search-bar" placeholder="Search exercises..." />
+  </section>
+
+  <section class="exercises-grid" id="exercises-grid">
+  </section>
+
+  <section class="programs-section">
+    <h2>PROGRAMS / SPLITS</h2>
+    <div class="program-list">
+      <div class="program-card">
+        <h3>Full Body (Beginner)</h3>
+        <p><strong>Freq:</strong> 3 days/week</p>
+        <p><strong>Focus:</strong> Compound lifts (Squat, Deadlift, Bench Press)</p>
+        <p>Ideal for new gym-goers to build foundational strength.</p>
+      </div>
+      <div class="program-card">
+        <h3>Upper/Lower Split</h3>
+        <p><strong>Freq:</strong> 4 days/week</p>
+        <p><strong>Focus:</strong> Alternating upper and lower body days</p>
+        <p>Balanced approach for consistent muscle growth and recovery.</p>
+      </div>
+      <div class="program-card">
+        <h3>Push/Pull/Legs</h3>
+        <p><strong>Freq:</strong> 6 days/week</p>
+        <p><strong>Focus:</strong> Movement-based splits</p>
+        <p>Maximizes volume and frequency for advanced lifters.</p>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
